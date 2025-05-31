@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Omar - Resume</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="language-toggle">
+                <button class="lang-btn active" onclick="switchLanguage('en')">EN</button>
+                <button class="lang-btn" onclick="switchLanguage('fr')">FR</button>
+            </div>
+
+            <div class="profile-img">
+                <img src="images/podisto.png" alt="podisto" width="120px" height="120px">
+            </div>
+            
+            <div id="en-header" class="lang-content">
+                <h1 class="name">ElHadji Omar DIONE</h1>
+                <p class="title">The Junior Developer</p>
+            </div>
+            
+            <div id="fr-header" class="lang-content hidden">
+                <h1 class="name">ElHadji Omar DIONE</h1>
+                <p class="title">Le Développeur Junior</p>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <!-- English Content -->
+            <div id="en-content" class="lang-content fade-transition show">
+                <section class="section">
+                    <h2 class="section-title">Contact</h2>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <span>thejuniordeveloper101@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📱</span>
+                            <span>+1 (438) 764-1359</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <span>Sherbrooke, Canada</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">🔗</span>
+                            <a href="https://www.linkedin.com/in/podisto/" target="_blank">LinkedIn</a>
+                            <a href="https://github.com/podisto" target="_blank">Github</a>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="section">
+                    <h2 class="section-title">About me</h2>
+                    <p class="justify">Experienced developer with over 10 years of experience in the IT industry, specializing in backend applications. I am passionate about becoming an advocate for software craftsmanship and delivering highly valuable products through clean and efficient code. To achieve this, I rely on proven software architectures and design patterns such as BDD, DDD, TDD, Hexagonal Architecture, SOLID principles, and OOP.</p>
+                </section>
+
+                <section class="section">
+                    <h2 class="section-title">Experiences</h2>
+                    <div class="experience-item" onclick="toggleExperience(this)">
+                        <h3 class="job-title">Senior Java Developer</h3>
+                        <p class="company"><a href="https://levioconsulting.com/" target="_blank">Levio Consulting Inc.</a></p>
+                        <p class="date">June 2022 - Now</p>
+                        <p>Primarily worked with the Spring Integration project while also maintaining legacy systems. I was involved in the development of new projects such as BAI (Bank Administration Institute), where I implemented business requirements using Gherkin, wrote automated tests with Newman, and integrated them into the Concourse pipeline.</p>
+                        <p></p>
+                        <p class="expand-hint">Click to see detailed tasks and technologies</p>
+                        <div class="experience-details">
+                            <div class="details-grid">
+                                <div class="detail-section">
+                                    <h5>Key Responsibilities</h5>
+                                    <ul>
+                                        <li>Lead a team of 4 frontend developers</li>
+                                        <li>Architect scalable React applications</li>
+                                        <li>Implement responsive designs with 99% accuracy</li>
+                                        <li>Optimize app performance, reducing load time by 60%</li>
+                                        <li>Conduct code reviews and mentor junior developers</li>
+                                        <li>Collaborate with product managers and designers</li>
+                                    </ul>
+                                </div>
+                                <div class="detail-section">
+                                    <h5>Technologies & Tools</h5>
+                                    <ul>
+                                        <li>React, TypeScript, Redux Toolkit</li>
+                                        <li>Next.js, Webpack, Vite</li>
+                                        <li>Styled-components, Material-UI</li>
+                                        <li>Jest, React Testing Library</li>
+                                        <li>Git, GitHub Actions, Docker</li>
+                                        <li>Figma, Jira, Confluence</li>
+                                    </ul>
+                                </div>
+                                <div class="detail-section">
+                                    <h5>Achievements</h5>
+                                    <ul>
+                                        <li>Reduced bundle size by 40% through code splitting</li>
+                                        <li>Improved Core Web Vitals scores by 35%</li>
+                                        <li>Led migration from JavaScript to TypeScript</li>
+                                        <li>Established coding standards and best practices</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="experience-item" onclick="toggleExperience(this)">
+                        
+                        <h3 class="job-title">Senior Backend Developer</h3>
+                        <p class="company"><a href="https://www.sgmaroc.com/">Société Générale Maroc</a></p>
+                        <p class="date">January 2022 - April 2022</p>
+                        <p>Developed and maintained multiple client-facing applications using Vue.js and Angular. Implemented responsive designs and improved site performance by 40%.</p>
+                        <p class="expand-hint">Click to see detailed tasks and technologies</p>
+                        <div class="experience-details">
+                            <div class="details-grid">
+                                <div class="detail-section">
+                                    <h5>Key Responsibilities</h5>
+                                    <ul>
+                                        <li>Develop and maintain 3 client-facing applications</li>
+                                        <li>Implement responsive designs for mobile-first approach</li>
+                                        <li>Integrate RESTful APIs and GraphQL endpoints</li>
+                                        <li>Optimize application performance and loading speeds</li>
+                                        <li>Participate in agile development processes</li>
+                                        <li>Debug and resolve cross-browser compatibility issues</li>
+                                    </ul>
+                                </div>
+                                <div class="detail-section">
+                                    <h5>Technologies & Tools</h5>
+                                    <ul>
+                                        <li>Vue.js, Vuex, Vue Router</li>
+                                        <li>Angular, RxJS, NgRx</li>
+                                        <li>SASS, Bootstrap, Tailwind CSS</li>
+                                        <li>Axios, Apollo GraphQL</li>
+                                        <li>Git, Jenkins, AWS S3</li>
+                                        <li>Chrome DevTools, Lighthouse</li>
+                                    </ul>
+                                </div>
+                                <div class="detail-section">
+                                    <h5>Achievements</h5>
+                                    <ul>
+                                        <li>Improved site performance by 40%</li>
+                                        <li>Reduced API response time by 25%</li>
+                                        <li>Implemented PWA features for offline functionality</li>
+                                        <li>Increased mobile user engagement by 30%</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="experience-item" onclick="toggleExperience(this)">
+                        
+                        <h3 class="job-title">Junior Web Developer</h3>
+                        <p class="company">WebSolutions Ltd.</p>
+                        <p class="date">June 2017 - February 2019</p>
+                        <p>Created interactive websites using HTML5, CSS3, and JavaScript. Collaborated with design teams to implement user-friendly interfaces.</p>
+                        <p class="expand-hint">Click to see detailed tasks and technologies</p>
+                        <div class="experience-details">
+                            <div class="details-grid">
+                                <div class="detail-section">
+                                    <h5>Key Responsibilities</h5>
+                                    <ul>
+                                        <li>Build responsive websites from design mockups</li>
+                                        <li>Implement interactive features with vanilla JavaScript</li>
+                                        <li>Collaborate with UX/UI designers on user interfaces</li>
+                                        <li>Test websites across multiple browsers and devices</li>
+                                        <li>Maintain and update existing client websites</li>
+                                        <li>Participate in client meetings and requirement gathering</li>
+                                    </ul>
+                                </div>
+                                <div class="detail-section">
+                                    <h5>Technologies & Tools</h5>
+                                    <ul>
+                                        <li>HTML5, CSS3, JavaScript (ES6+)</li>
+                                        <li>jQuery, Bootstrap</li>
+                                        <li>PHP, MySQL basics</li>
+                                        <li>WordPress, Custom themes</li>
+                                        <li>Git, FTP, cPanel</li>
+                                        <li>Photoshop, Sketch</li>
+                                    </ul>
+                                </div>
+                                <div class="detail-section">
+                                    <h5>Achievements</h5>
+                                    <ul>
+                                        <li>Delivered 15+ websites on time and within budget</li>
+                                        <li>Improved website loading speed by 50% on average</li>
+                                        <li>Achieved 100% cross-browser compatibility</li>
+                                        <li>Received "Rising Star" award in first year</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="section">
+                    <h2 class="section-title">Education</h2>
+                    <div class="education-item">
+                        <h3 class="degree">Bachelor of Science in Computer Science</h3>
+                        <p class="school">University of California, Berkeley</p>
+                        <p class="date">2013 - 2017</p>
+                    </div>
+                </section>
+
+                <section class="section">
+                    <h2 class="section-title">Certifications</h2>
+                    <div class="experience-item">
+                        <h3 class="job-title">Oracle Certified Associate Java SE 8 Programmer</h3>
+                        <p class="company">Oracle Corporation</p>
+                        <p class="date">2022</p>
+                        <p>Demonstrated proficiency in Java SE 8 programming fundamentals, including object-oriented concepts, Java API usage, and core programming constructs.</p>
+                    </div>
+                    <div class="experience-item">
+                        <h3 class="job-title">AWS Certified Cloud Practitioner</h3>
+                        <p class="company">Amazon Web Services</p>
+                        <p class="date">August 2024</p>
+                        <p>Validated foundational understanding of AWS Cloud services, security, architecture, pricing, and support to effectively demonstrate AWS Cloud value proposition.</p>
+                    </div>
+                </section>
+            </div>
+
+            <!-- French Content -->
+            <div id="fr-content" class="lang-content fade-transition hidden">
+                <section class="section">
+                    <h2 class="section-title">Informations de Contact</h2>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <span>sarah.johnson@email.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📱</span>
+                            <span>+1 (555) 123-4567</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <span>San Francisco, CA</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">🔗</span>
+                            <span>linkedin.com/in/sarahjohnson</span>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="section">
+                    <h2 class="section-title">Résumé Professionnel</h2>
+                    <p>Développeuse Frontend expérimentée avec plus de 8 ans d'expertise dans la création d'applications web responsives et centrées sur l'utilisateur. Maîtrise des frameworks JavaScript modernes et passionnée par la création d'expériences utilisateur exceptionnelles grâce à un code propre et efficace.</p>
+                </section>
+
+                <section class="section">
+                    <h2 class="section-title">Expérience Professionnelle</h2>
+                    <div class="experience-item" onclick="toggleExperience(this)">
+                        
+                        <h3 class="job-title">Développeuse Frontend Senior</h3>
+                        <p class="company">TechCorp Inc.</p>
+                        <p class="date">Janvier 2022 - Présent</p>
+                        <p>Direction du développement d'applications web responsives utilisant React et TypeScript. Collaboration avec les équipes UX/UI pour implémenter des designs au pixel près et optimiser les performances des applications.</p>
+                        <p class="expand-hint">Cliquez pour voir les tâches détaillées et technologies</p>
+                        <div class="experience-details">
+                            <div class="details-grid">
+                                <div class="detail-section">
+                                    <h5>Responsabilités Clés</h5>
+                                    <ul>
+                                        <li>Direction d'une équipe de 4 développeurs frontend</li>
+                                        <li>Architecture d'applications React évolutives</li>
+                                        <li>Implémentation de designs responsives avec 99% de précision</li>
+                                        <li>Optimisation des performances, réduction du temps de chargement de 60%</li>
+                                        <li>Révisions de code et mentorat des développeurs juniors</li>
+                                        <li>Collaboration avec les chefs de produit et designers</li>
+                                    </ul>
+                                </div>
+                                <div class="detail-section">
+                                    <h5>Technologies & Outils</h5>
+                                    <ul>
+                                        <li>React, TypeScript, Redux Toolkit</li>
+                                        <li>Next.js, Webpack, Vite</li>
+                                        <li>Styled-components, Material-UI</li>
+                                        <li>Jest, React Testing Library</li>
+                                        <li>Git, GitHub Actions, Docker</li>
+                                        <li>Figma, Jira, Confluence</li>
+                                    </ul>
+                                </div>
+                                <div class="detail-section">
+                                    <h5>Réalisations</h5>
+                                    <ul>
+                                        <li>Réduction de la taille du bundle de 40% via code splitting</li>
+                                        <li>Amélioration des scores Core Web Vitals de 35%</li>
+                                        <li>Direction de la migration de JavaScript vers TypeScript</li>
+                                        <li>Établissement des standards de codage et bonnes pratiques</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="experience-item" onclick="toggleExperience(this)">
+                        
+                        <h3 class="job-title">Développeuse Frontend</h3>
+                        <p class="company">StartupXYZ</p>
+                        <p class="date">Mars 2019 - Décembre 2021</p>
+                        <p>Développement et maintenance de plusieurs applications client utilisant Vue.js et Angular. Implémentation de designs responsives et amélioration des performances du site de 40%.</p>
+                        <p class="expand-hint">Cliquez pour voir les tâches détaillées et technologies</p>
+                        <div class="experience-details">
+                            <div class="details-grid">
+                                <div class="detail-section">
+                                    <h5>Responsabilités Clés</h5>
+                                    <ul>
+                                        <li>Développement et maintenance de 3 applications client</li>
+                                        <li>Implémentation de designs responsives mobile-first</li>
+                                        <li>Intégration d'APIs RESTful et endpoints GraphQL</li>
+                                        <li>Optimisation des performances et vitesses de chargement</li>
+                                        <li>Participation aux processus de développement agile</li>
+                                        <li>Débogage et résolution des problèmes de compatibilité navigateurs</li>
+                                    </ul>
+                                </div>
+                                <div class="detail-section">
+                                    <h5>Technologies & Outils</h5>
+                                    <ul>
+                                        <li>Vue.js, Vuex, Vue Router</li>
+                                        <li>Angular, RxJS, NgRx</li>
+                                        <li>SASS, Bootstrap, Tailwind CSS</li>
+                                        <li>Axios, Apollo GraphQL</li>
+                                        <li>Git, Jenkins, AWS S3</li>
+                                        <li>Chrome DevTools, Lighthouse</li>
+                                    </ul>
+                                </div>
+                                <div class="detail-section">
+                                    <h5>Réalisations</h5>
+                                    <ul>
+                                        <li>Amélioration des performances du site de 40%</li>
+                                        <li>Réduction du temps de réponse API de 25%</li>
+                                        <li>Implémentation des fonctionnalités PWA pour mode hors ligne</li>
+                                        <li>Augmentation de l'engagement utilisateur mobile de 30%</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="experience-item" onclick="toggleExperience(this)">
+                        
+                        <h3 class="job-title">Développeuse Web Junior</h3>
+                        <p class="company">WebSolutions Ltd.</p>
+                        <p class="date">Juin 2017 - Février 2019</p>
+                        <p>Création de sites web interactifs utilisant HTML5, CSS3 et JavaScript. Collaboration avec les équipes de design pour implémenter des interfaces conviviales.</p>
+                        <p class="expand-hint">Cliquez pour voir les tâches détaillées et technologies</p>
+                        <div class="experience-details">
+                            <div class="details-grid">
+                                <div class="detail-section">
+                                    <h5>Responsabilités Clés</h5>
+                                    <ul>
+                                        <li>Construction de sites web responsives à partir de maquettes design</li>
+                                        <li>Implémentation de fonctionnalités interactives avec JavaScript vanilla</li>
+                                        <li>Collaboration avec les designers UX/UI sur les interfaces utilisateur</li>
+                                        <li>Test des sites web sur multiples navigateurs et appareils</li>
+                                        <li>Maintenance et mise à jour des sites clients existants</li>
+                                        <li>Participation aux réunions client et collecte des exigences</li>
+                                    </ul>
+                                </div>
+                                <div class="detail-section">
+                                    <h5>Technologies & Outils</h5>
+                                    <ul>
+                                        <li>HTML5, CSS3, JavaScript (ES6+)</li>
+                                        <li>jQuery, Bootstrap</li>
+                                        <li>PHP, MySQL (bases)</li>
+                                        <li>WordPress, Thèmes personnalisés</li>
+                                        <li>Git, FTP, cPanel</li>
+                                        <li>Photoshop, Sketch</li>
+                                    </ul>
+                                </div>
+                                <div class="detail-section">
+                                    <h5>Réalisations</h5>
+                                    <ul>
+                                        <li>Livraison de 15+ sites web dans les délais et budgets</li>
+                                        <li>Amélioration de la vitesse de chargement de 50% en moyenne</li>
+                                        <li>Atteinte de 100% de compatibilité cross-browser</li>
+                                        <li>Réception du prix "Étoile Montante" la première année</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="section">
+                    <h2 class="section-title">Formation</h2>
+                    <div class="education-item">
+                        <h3 class="degree">Licence en Sciences Informatiques</h3>
+                        <p class="school">Université de Californie, Berkeley</p>
+                        <p class="date">2013 - 2017</p>
+                    </div>
+                </section>
+
+                <section class="section">
+                    <h2 class="section-title">Certifications</h2>
+                    <div class="experience-item">
+                        <h3 class="job-title">Oracle Certified Associate Java SE 8 Programmer</h3>
+                        <p class="company">Oracle Corporation</p>
+                        <p class="date">2022</p>
+                        <p>Maîtrise démontrée des fondamentaux de la programmation Java SE 8, incluant les concepts orientés objet, l'utilisation de l'API Java et les constructions de programmation essentielles.</p>
+                    </div>
+                    <div class="experience-item">
+                        <h3 class="job-title">AWS Certified Cloud Practitioner</h3>
+                        <p class="company">Amazon Web Services</p>
+                        <p class="date">Août 2024</p>
+                        <p>Compréhension fondamentale validée des services AWS Cloud, sécurité, architecture, tarification et support pour démontrer efficacement la proposition de valeur AWS Cloud.</p>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
